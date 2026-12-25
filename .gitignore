@@ -1,0 +1,8 @@
+messages*.html
+result.json
+*.zip
+*Chat_Story.html
+photos/
+video_files/
+voice_messages/
+files/
