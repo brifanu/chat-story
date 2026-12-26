@@ -107,3 +107,25 @@ button:hover,button:focus-visible{background:#E8F8FF;border-color:#5CC8F1}
 @media(max-width:850px){.day-grid{grid-template-columns:1fr}.activity-head{padding:8px 10px}.hour-profile{height:clamp(155px,28vw,212px)}.matrix-scale{justify-content:flex-start}}
 @media(max-width:480px){.rhythm-card{padding:11px}.heat{grid-template-columns:20px repeat(24,minmax(0,1fr));gap:2px}.heat label{font-size:8px}.heat i{border-radius:2px}.scale-swatches i{width:17px}.activity-head strong{font-size:13px}.activity-number{font-size:17px}.hour-profile{gap:3px}.peak-day{padding:11px}}
 @media(prefers-reduced-motion:reduce){.peak-day,.peak-track i{transition:none}}
+/* Iменные награды: равное место для каждой участницы. */
+.honors-heading{margin:21px 0 12px}
+.honors-heading h3,.general-awards-heading{font:650 20px/1.3 Georgia,serif;color:#B9224A;margin:0}
+.honors-heading .note{margin:5px 0 0}
+.honors-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.honor-card{min-width:0;background:#fff;border:1px solid #D5E8F2;border-top:3px solid var(--honor-color);border-radius:17px;padding:17px 18px;box-shadow:var(--shadow);transition:transform .24s var(--motion-ease),box-shadow .24s,border-color .24s}
+.honor-card:hover,.honor-card:focus-within{transform:translateY(-2px);box-shadow:0 9px 26px #0D84A71A;border-color:var(--honor-color)}
+.honor-person{display:flex;align-items:center;gap:11px;margin-bottom:13px}
+.honor-person .avatar{width:52px;height:52px;flex:none;outline:2px solid var(--honor-color);outline-offset:2px}
+.honor-person h3{font:650 23px/1.1 Georgia,serif;color:#23445B;margin:0}
+.honor-medals{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.honor-medal{border:1px solid #D9EDF5;background:linear-gradient(145deg,#FFFFFF,#F1F9FD);border-radius:12px;padding:12px 13px;transition:border-color .23s,box-shadow .23s,transform .23s;min-width:0}
+.honor-medal:hover,.honor-medal:focus-visible{border-color:var(--honor-color);outline:none;box-shadow:0 5px 14px #2385A51C;transform:translateY(-2px)}
+.honor-medal-title{display:flex;align-items:baseline;gap:6px;min-height:37px}
+.honor-star{color:var(--honor-color);font-size:16px;flex:none}
+.honor-medal h4{font-size:14px;line-height:1.3;color:#23465C;margin:0;font-weight:750}
+.honor-medal strong{display:block;font-variant-numeric:tabular-nums;font-size:28px;line-height:1.15;color:var(--honor-color);margin:6px 0}
+.honor-medal p{font-size:12px;line-height:1.35;color:#466478;margin:0}
+.general-awards-heading{margin:28px 0 12px}
+@media(max-width:850px){.honors-grid{grid-template-columns:1fr}}
+@media(max-width:480px){.honor-card{padding:14px}.honor-medals{gap:7px}.honor-medal{padding:10px}.honor-medal-title{min-height:43px}.honor-medal strong{font-size:25px}}
+@media(prefers-reduced-motion:reduce){.honor-card,.honor-medal{transition:none}}
